@@ -1,0 +1,7 @@
+Time = 0 ns  | A = 0011 | B = 0101 | Cin = 0 | Sum = 1000 | Cout = 0
+Time = 10 ns | A = 0111 | B = 0100 | Cin = 0 | Sum = 1011 | Cout = 0
+Time = 20 ns | A = 1111 | B = 0001 | Cin = 0 | Sum = 0000 | Cout = 1
+Time = 30 ns | A = 1010 | B = 0101 | Cin = 0 | Sum = 1111 | Cout = 0
+Time = 40 ns | A = 1000 | B = 1000 | Cin = 0 | Sum = 0000 | Cout = 1
+Time = 50 ns | A = 1001 | B = 0110 | Cin = 1 | Sum = 0000 | Cout = 1
+Time = 60 ns | A = 1111 | B = 1111 | Cin = 1 | Sum = 1111 | Cout = 1
